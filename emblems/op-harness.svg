@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 168 132" fill="none" stroke-linejoin="round" stroke-linecap="round">
+<title>共享代码与双清单的验证回路</title>
+<defs>
+<linearGradient id="cobalt" x1=".15" y1=".02" x2=".85" y2=".97"><stop offset="0" stop-color="#73b8ff"/><stop offset="0.5" stop-color="#285dfa"/><stop offset="1" stop-color="#102ca9"/></linearGradient>
+<linearGradient id="blueEdge" x1=".15" y1=".02" x2=".85" y2=".97"><stop offset="0" stop-color="#3370f6"/><stop offset="0.5" stop-color="#10278a"/><stop offset="1" stop-color="#091b68"/></linearGradient>
+<linearGradient id="sheet" x1=".15" y1=".02" x2=".85" y2=".97"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#e0edff"/><stop offset="1" stop-color="#a3c6fd"/></linearGradient>
+<linearGradient id="ice" x1=".15" y1=".02" x2=".85" y2=".97"><stop offset="0" stop-color="#ecf8ff"/><stop offset="0.5" stop-color="#addaff"/><stop offset="1" stop-color="#639bf9"/></linearGradient>
+<linearGradient id="wire" x1=".15" y1=".02" x2=".85" y2=".97"><stop offset="0" stop-color="#293edf"/><stop offset="0.5" stop-color="#246cfe"/><stop offset="1" stop-color="#38a9f4"/></linearGradient>
+</defs>
+<path d="M19 80C-4 23 90-1 137 30" stroke="url(#wire)" stroke-width="5"/>
+<path d="M127 18L139 31L121 34" fill="none" stroke="#1742d8" stroke-width="4.4"/>
+<g transform="matrix(.97 -.19 0 1 31 42)">
+  <rect width="72" height="60" rx="6" x="-4" y="2" fill="url(#blueEdge)"/>
+  <rect width="72" height="60" rx="6" fill="url(#cobalt)" stroke="#8bbcff"/>
+  <path d="M0 14H72" stroke="#b8d9ff" stroke-width="1.4"/>
+  <path d="M8 7H9M16 7H17M24 7H25" stroke="#e9faff" stroke-width="3.5"/>
+  <path d="M12 24H37M12 46H35M20 32H43M20 39H32" stroke="#dbedff" stroke-width="3"/>
+</g>
+<g transform="matrix(.98 -.19 0 1 82 51)">
+  <rect width="51" height="50" rx="5" x="-2.5" y="2" fill="#507fdb"/>
+  <rect width="51" height="50" rx="5" fill="url(#ice)" stroke="#375eac"/>
+  <path d="M8 13L11 16L16 9M23 13H39M8 24L11 27L16 20M23 24H39" stroke="#1b4fc6" stroke-width="2.6"/>
+  <rect width="51" height="48" rx="5" x="12" y="18" fill="#244b9c"/>
+  <rect width="51" height="48" rx="5" x="14" y="16" fill="url(#sheet)" stroke="#7396dc"/>
+  <path d="M23 28L26 31L31 24M38 28H54M23 40L26 43L31 36M38 40H54M23 52L26 55L31 48M38 52H50" stroke="#1944b1" stroke-width="2.5"/>
+</g>
+<path d="M153 60C164 103 95 140 36 106" stroke="white" stroke-width="8"/>
+<path d="M153 60C164 103 95 140 36 106" stroke="url(#wire)" stroke-width="5"/>
+<path d="M44 120L34 105L52 104" stroke="#226af8" stroke-width="4.4"/>
+</svg>

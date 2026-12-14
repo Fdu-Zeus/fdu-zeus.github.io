@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 168 132" fill="none" stroke-linejoin="round" stroke-linecap="round">
+<title>连接表中的共同字段并读取执行反馈</title>
+<defs>
+<linearGradient id="cobalt" x1=".15" y1=".02" x2=".85" y2=".97"><stop offset="0" stop-color="#73b8ff"/><stop offset="0.5" stop-color="#285dfa"/><stop offset="1" stop-color="#102ca9"/></linearGradient>
+<linearGradient id="blueEdge" x1=".15" y1=".02" x2=".85" y2=".97"><stop offset="0" stop-color="#3370f6"/><stop offset="0.5" stop-color="#10278a"/><stop offset="1" stop-color="#091b68"/></linearGradient>
+<linearGradient id="sheet" x1=".15" y1=".02" x2=".85" y2=".97"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#e0edff"/><stop offset="1" stop-color="#a3c6fd"/></linearGradient>
+<linearGradient id="edge" x1=".15" y1=".02" x2=".85" y2=".97"><stop offset="0" stop-color="#6994eb"/><stop offset="0.5" stop-color="#3b68d3"/><stop offset="1" stop-color="#3058ae"/></linearGradient>
+<linearGradient id="mint" x1=".15" y1=".02" x2=".85" y2=".97"><stop offset="0" stop-color="#c4feff"/><stop offset="0.5" stop-color="#78e0e9"/><stop offset="1" stop-color="#269cda"/></linearGradient>
+<linearGradient id="glass" x1=".15" y1=".02" x2=".85" y2=".97"><stop offset="0" stop-color="#a5d5ff"/><stop offset="0.5" stop-color="#4882fa"/><stop offset="1" stop-color="#1c4edf"/></linearGradient>
+<linearGradient id="wire" x1=".15" y1=".02" x2=".85" y2=".97"><stop offset="0" stop-color="#293edf"/><stop offset="0.5" stop-color="#246cfe"/><stop offset="1" stop-color="#38a9f4"/></linearGradient>
+</defs>
+<g transform="matrix(.97 .24 0 1 14 16)">
+  <rect x="3" y="-2" width="55" height="74" rx="5" fill="url(#edge)"/>
+  <rect width="55" height="74" rx="5" fill="url(#sheet)" stroke="#86a5dd"/>
+  <path d="M6 11H26" stroke="#3456a9" stroke-width="3.4"/>
+  <path d="M0 18H55V33H0Z" fill="url(#glass)"/>
+  <path d="M6 26H37" stroke="white" stroke-width="3"/>
+  <path d="M6 43H32M6 54H42M6 65H34" stroke="#7495d3" stroke-width="3"/>
+</g>
+<g transform="matrix(.97 -.24 0 1 98 48)">
+  <rect x="-3" y="2" width="55" height="72" rx="5" fill="url(#blueEdge)"/>
+  <rect width="55" height="72" rx="5" fill="url(#cobalt)" stroke="#5887e8"/>
+  <path d="M8 12H35" stroke="#f3fcff" stroke-width="3.4"/>
+  <path d="M0 20H55M0 33H55M0 61H55" stroke="#b6dcff" stroke-width="1.7"/>
+  <path d="M10 27H34M10 40H40M10 66H35" stroke="#abcfff" stroke-width="3"/>
+  <path d="M0 47H55V60H0Z" fill="url(#mint)"/>
+  <path d="M15 54H40" stroke="#254cb8" stroke-width="3"/>
+</g>
+<path d="M61 53H75Q84 53 84 62V91Q84 100 93 100H104" stroke="white" stroke-width="8"/>
+<path d="M61 53H75Q84 53 84 62V91Q84 100 93 100H104" stroke="url(#wire)" stroke-width="4"/>
+<circle cx="61" cy="53" r="5" fill="#1735bc" stroke="white" stroke-width="2"/>
+<circle cx="104" cy="100" r="5" fill="#193ec6" stroke="white" stroke-width="2"/>
+<path d="M133 25Q108 3 76 18" stroke="url(#wire)" stroke-width="3.8"/>
+<path d="M81 6L73 19L88 22" stroke="#2258e9" stroke-width="3.6"/>
+</svg>

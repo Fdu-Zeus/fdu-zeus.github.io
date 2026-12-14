@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 168 132" fill="none" stroke-linejoin="round" stroke-linecap="round">
+<title>多文件分析中的验证与回退</title>
+<defs>
+<linearGradient id="cobalt" x1=".15" y1=".02" x2=".85" y2=".97"><stop offset="0" stop-color="#73b8ff"/><stop offset="0.5" stop-color="#285dfa"/><stop offset="1" stop-color="#102ca9"/></linearGradient>
+<linearGradient id="blueEdge" x1=".15" y1=".02" x2=".85" y2=".97"><stop offset="0" stop-color="#3370f6"/><stop offset="0.5" stop-color="#10278a"/><stop offset="1" stop-color="#091b68"/></linearGradient>
+<linearGradient id="sheet" x1=".15" y1=".02" x2=".85" y2=".97"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#e0edff"/><stop offset="1" stop-color="#a3c6fd"/></linearGradient>
+<linearGradient id="ice" x1=".15" y1=".02" x2=".85" y2=".97"><stop offset="0" stop-color="#ecf8ff"/><stop offset="0.5" stop-color="#addaff"/><stop offset="1" stop-color="#639bf9"/></linearGradient>
+<linearGradient id="edge" x1=".15" y1=".02" x2=".85" y2=".97"><stop offset="0" stop-color="#6994eb"/><stop offset="0.5" stop-color="#3b68d3"/><stop offset="1" stop-color="#3058ae"/></linearGradient>
+<linearGradient id="wire" x1=".15" y1=".02" x2=".85" y2=".97"><stop offset="0" stop-color="#293edf"/><stop offset="0.5" stop-color="#246cfe"/><stop offset="1" stop-color="#38a9f4"/></linearGradient>
+</defs>
+<g transform="matrix(.96 -.31 0 1 20 32)">
+  <rect x="-3" y="2" width="62" height="66" rx="5" fill="url(#edge)"/>
+  <rect width="62" height="66" rx="5" fill="url(#sheet)" stroke="#7c9edf"/>
+  <path d="M10 13H35M10 24H49M10 33H41M10 42H27" stroke="#658cd2" stroke-width="3"/>
+</g>
+<g transform="matrix(.96 -.31 0 1 44 48)">
+  <rect x="-3" y="2" width="62" height="66" rx="5" fill="url(#edge)"/>
+  <rect width="62" height="66" rx="5" fill="url(#ice)" stroke="#6597ef"/>
+  <path d="M9 13H36M9 24H48M9 33H38M9 42H32" stroke="#3864ca" stroke-width="3"/>
+</g>
+<g transform="matrix(.96 -.31 0 1 71 61)">
+  <rect x="-3" y="2" width="72" height="63" rx="5" fill="url(#blueEdge)"/>
+  <rect width="72" height="63" rx="5" fill="url(#cobalt)" stroke="#6597ef"/>
+  <path d="M8 11H27M36 11H53" stroke="#e2f4ff" stroke-width="3"/>
+  <path d="M8 21H64V54H8ZM8 32H64M8 43H64M27 21V54M46 21V54" stroke="#cbe9ff" stroke-width="1.7"/>
+  <path d="M27 32H46V43H27Z" fill="#92f6ff" stroke="#efffff" stroke-width="1.8"/>
+</g>
+<path d="M107 87H132C166 87 163 24 120 24H88" stroke="white" stroke-width="8"/>
+<path d="M107 87H132C166 87 163 24 120 24H88" stroke="url(#wire)" stroke-width="4"/>
+<path d="M100 12L86 24L100 36" stroke="#1f4bd8" stroke-width="4"/>
+<circle cx="107" cy="87" r="4.4" fill="#c2ffff" stroke="#1746dc" stroke-width="2.2"/>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 168 132" fill="none" stroke-linejoin="round" stroke-linecap="round">
+<title>历史片段通过有限的证据窗口</title>
+<defs>
+<linearGradient id="cobalt" x1=".15" y1=".02" x2=".85" y2=".97"><stop offset="0" stop-color="#73b8ff"/><stop offset="0.5" stop-color="#285dfa"/><stop offset="1" stop-color="#102ca9"/></linearGradient>
+<linearGradient id="blueEdge" x1=".15" y1=".02" x2=".85" y2=".97"><stop offset="0" stop-color="#3370f6"/><stop offset="0.5" stop-color="#10278a"/><stop offset="1" stop-color="#091b68"/></linearGradient>
+<linearGradient id="ice" x1=".15" y1=".02" x2=".85" y2=".97"><stop offset="0" stop-color="#ecf8ff"/><stop offset="0.5" stop-color="#addaff"/><stop offset="1" stop-color="#639bf9"/></linearGradient>
+<linearGradient id="mint" x1=".15" y1=".02" x2=".85" y2=".97"><stop offset="0" stop-color="#c4feff"/><stop offset="0.5" stop-color="#78e0e9"/><stop offset="1" stop-color="#269cda"/></linearGradient>
+<linearGradient id="glass" x1=".15" y1=".02" x2=".85" y2=".97"><stop offset="0" stop-color="#a5d5ff"/><stop offset="0.5" stop-color="#4882fa"/><stop offset="1" stop-color="#1c4edf"/></linearGradient>
+<linearGradient id="silver" x1=".15" y1=".02" x2=".85" y2=".97"><stop offset="0" stop-color="#fbfeff"/><stop offset="0.5" stop-color="#ccdeff"/><stop offset="1" stop-color="#f5faff"/></linearGradient>
+</defs>
+<style>
+@media(max-width:94px){
+  .sheets {stroke:#6090db;stroke-width:1.4;fill:url(#ice)}
+  .rule {display:none}.lip {stroke:#112b90;stroke-width:2}}
+</style>
+<g transform="matrix(1 -.25 0 1 11 35)">
+  <g class="sheets" fill="url(#silver)" stroke="#87a6dd" stroke-width="1.3">
+    <rect x="0" y="4" width="78" height="12" rx="3"/>
+    <rect x="11" y="22" width="67" height="12" rx="3"/>
+    <rect x="0" y="40" width="78" height="12" rx="3"/>
+    <rect x="8" y="58" width="70" height="12" rx="3"/>
+    <rect x="0" y="76" width="78" height="12" rx="3"/>
+  </g>
+  <path class="rule" d="M8 10H35M19 28H45M8 46H38M16 64H39M8 82H43" stroke="#6589c6" stroke-width="3"/>
+</g>
+<path d="M73 17L113 35V109L73 90ZM79 29V84L107 97V42Z" fill="url(#blueEdge)" fill-rule="evenodd" stroke="#0c32ab" stroke-width="2"/>
+<path d="M67 20L107 38V112L67 93ZM73 32V87L101 100V45Z" fill="url(#glass)" fill-rule="evenodd" stroke="#3563d2" stroke-width="1.8"/>
+<path d="M78 34L102 45V99L78 88Z" fill="#96c8ff" opacity=".34"/>
+<g transform="matrix(1 -.25 0 1 45 50)">
+  <rect y="0" width="98" height="14" rx="3" fill="url(#blueEdge)"/>
+  <rect y="-2" width="98" height="13" rx="3" fill="url(#cobalt)" stroke="#a6c8ff"/>
+  <path d="M14 4H31M39 4H84" stroke="#c2efff" stroke-width="3"/>
+  <rect x="10" y="23" width="98" height="14" rx="3" fill="url(#blueEdge)"/>
+  <rect x="10" y="21" width="98" height="13" rx="3" fill="url(#cobalt)" stroke="#a6c8ff"/>
+  <path d="M20 27H50M59 27H95" stroke="#c2efff" stroke-width="3"/>
+  <rect x="16" y="46" width="81" height="14" rx="3" fill="url(#blueEdge)"/>
+  <rect x="16" y="44" width="81" height="13" rx="3" fill="url(#mint)" stroke="#cbf7ff"/>
+  <path d="M27 50H70" stroke="#1740b1" stroke-width="3"/>
+</g>
+<path d="M101 45L107 38V112L101 100Z" fill="url(#ice)" stroke="#5083f4"/>
+<path class="lip" d="M107 38L113 35V109L107 112Z" fill="url(#blueEdge)"/>
+<path d="M68 20L107 38L113 35L73 17Z" fill="url(#silver)" stroke="#4b79e9"/>
+</svg>

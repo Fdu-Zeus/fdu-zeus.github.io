@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 168 132" fill="none" stroke-linejoin="round" stroke-linecap="round">
+<title>轨迹中的修改建议按代码位置注入</title>
+<defs>
+<linearGradient id="cobalt" x1=".15" y1=".02" x2=".85" y2=".97"><stop offset="0" stop-color="#73b8ff"/><stop offset="0.5" stop-color="#285dfa"/><stop offset="1" stop-color="#102ca9"/></linearGradient>
+<linearGradient id="blueEdge" x1=".15" y1=".02" x2=".85" y2=".97"><stop offset="0" stop-color="#3370f6"/><stop offset="0.5" stop-color="#10278a"/><stop offset="1" stop-color="#091b68"/></linearGradient>
+<linearGradient id="sheet" x1=".15" y1=".02" x2=".85" y2=".97"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#e0edff"/><stop offset="1" stop-color="#a3c6fd"/></linearGradient>
+<linearGradient id="ice" x1=".15" y1=".02" x2=".85" y2=".97"><stop offset="0" stop-color="#ecf8ff"/><stop offset="0.5" stop-color="#addaff"/><stop offset="1" stop-color="#639bf9"/></linearGradient>
+<linearGradient id="edge" x1=".15" y1=".02" x2=".85" y2=".97"><stop offset="0" stop-color="#6994eb"/><stop offset="0.5" stop-color="#3b68d3"/><stop offset="1" stop-color="#3058ae"/></linearGradient>
+<linearGradient id="mint" x1=".15" y1=".02" x2=".85" y2=".97"><stop offset="0" stop-color="#c4feff"/><stop offset="0.5" stop-color="#78e0e9"/><stop offset="1" stop-color="#269cda"/></linearGradient>
+<linearGradient id="silver" x1=".15" y1=".02" x2=".85" y2=".97"><stop offset="0" stop-color="#fbfeff"/><stop offset="0.5" stop-color="#ccdeff"/><stop offset="1" stop-color="#f5faff"/></linearGradient>
+<linearGradient id="wire" x1=".15" y1=".02" x2=".85" y2=".97"><stop offset="0" stop-color="#293edf"/><stop offset="0.5" stop-color="#246cfe"/><stop offset="1" stop-color="#38a9f4"/></linearGradient>
+</defs>
+<g transform="translate(3, 1)">
+  <path d="M12 92L63 66L113 93L62 122Z" fill="url(#edge)" stroke="#355abb" stroke-width="1.4"/>
+  <path d="M12 87L63 61L113 88L62 116Z" fill="url(#sheet)" stroke="#8eafe9"/>
+  <path d="M12 76L63 50L113 77L62 105Z" fill="url(#edge)" stroke="#4774c1"/>
+  <path d="M12 71L63 45L113 72L62 100Z" fill="url(#ice)" stroke="#739de3"/>
+  <path d="M12 60L63 34L113 61L62 89Z" fill="url(#blueEdge)"/>
+  <path d="M12 55L63 29L113 56L62 84Z" fill="url(#cobalt)" stroke="#436adb"/>
+  <path d="M32 55L55 43M44 60L61 51M55 66L74 56" stroke="#d7efff" stroke-width="3"/>
+</g>
+<g transform="matrix(.93 -.37 0 1 102 33)">
+  <rect x="-3" y="1" width="53" height="66" rx="5" fill="url(#edge)"/>
+  <rect width="53" height="66" rx="5" fill="url(#silver)" stroke="#7aa4ed"/>
+  <path d="M10 12H30M10 22H39M10 49H36M10 57H27" stroke="#6b90cd" stroke-width="3"/>
+  <path d="M0 31H45V41H0" fill="url(#cobalt)"/>
+</g>
+<path d="M74 58V40C74 13 108 8 115 29L123 46" stroke="white" stroke-width="6"/>
+<path d="M74 58V40C74 13 108 8 115 29L123 46" stroke="url(#wire)" stroke-width="3.5"/>
+<path d="M64 61L84 51L98 57L78 68Z" fill="#1336a8"/>
+<path d="M64 58L84 48L98 54L78 65Z" fill="url(#mint)" stroke="#b2f8ff"/>
+<path d="M110 43L124 49L130 35" stroke="#2053d9" stroke-width="3.5"/>
+<circle cx="129" cy="58" r="6" fill="#96eef6" stroke="white" stroke-width="2.5"/>
+</svg>

@@ -1,0 +1,1 @@
+import{j as s}from"./DemoUI.CxETKVWV.js";function l({text:a,masked:r=!1}){const m=a.match(/[^，。]*[，。]|[^，。]+$/g)??[a];return s.jsx(s.Fragment,{children:m.map((e,n)=>s.jsx("span",{className:"example-clause",children:r?Array.from(e,(x,t)=>s.jsx("i",{},t)):e},n))})}export{l as E};

@@ -1,6 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 36">
-  <g fill="#124fe5" transform="translate(5 2) skewX(-9)">
-    <path fill-rule="evenodd" d="M0 0h11a16 16 0 0 1 0 32H0zm7 7v18h4a9 9 0 0 0 0-18z"/>
-    <path d="M20 0h6a16 16 0 0 1 0 32h-6a19 19 0 0 0 0-32z"/>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 40">
+  <defs>
+   <linearGradient id="lap" x1=".15" y1=".2" x2=".83" y2=".92"><stop stop-color="#184ef2"/><stop offset="1" stop-color="#112caa"/></linearGradient>
+   <linearGradient id="rim" x1="0" y1=".1" x2=".5" y2="1"><stop stop-color="#8cb8ff"/><stop offset=".7" stop-color="#345fe9"/><stop offset="1" stop-color="#1640c8"/></linearGradient>
+  </defs>
+  <path fill="url(#rim)" d="M26 3.2h4.1c11 0 17.9 7.2 16.4 16.8-1.45 9.44-9.83 16.8-21 16.8h-5.6C37.7 31.5 44.4 12.2 26 3.2Z"/>
+  <path fill="url(#lap)" fill-rule="evenodd" d="M7.2 3.2h10C28 3.2 35 10.8 33.6 20c-1.44 9.44-10.3 16.8-21 16.8H1.4L7.2 3.2Zm6 7.1L10 29.7h3.5c6.2 0 11.2-4.1 12.1-9.7s-2.5-9.7-8.9-9.7Z"/>
 </svg>

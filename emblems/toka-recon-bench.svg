@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 168 132" fill="none" stroke-linejoin="round" stroke-linecap="round">
+<title>从传感器到等离子体截面重建</title>
+<defs>
+<linearGradient id="cobalt" x1=".15" y1=".02" x2=".85" y2=".97"><stop offset="0" stop-color="#73b8ff"/><stop offset="0.5" stop-color="#285dfa"/><stop offset="1" stop-color="#102ca9"/></linearGradient>
+<linearGradient id="blueEdge" x1=".15" y1=".02" x2=".85" y2=".97"><stop offset="0" stop-color="#3370f6"/><stop offset="0.5" stop-color="#10278a"/><stop offset="1" stop-color="#091b68"/></linearGradient>
+<linearGradient id="mint" x1=".15" y1=".02" x2=".85" y2=".97"><stop offset="0" stop-color="#c4feff"/><stop offset="0.5" stop-color="#78e0e9"/><stop offset="1" stop-color="#269cda"/></linearGradient>
+<linearGradient id="silver" x1=".15" y1=".02" x2=".85" y2=".97"><stop offset="0" stop-color="#fbfeff"/><stop offset="0.5" stop-color="#ccdeff"/><stop offset="1" stop-color="#f5faff"/></linearGradient>
+</defs>
+<g transform="translate(3 0)">
+  <path d="M48 14C78 14 99 48 99 67C99 91 74 119 46 119C20 119 17 88 17 65C17 34 23 14 48 14Z" fill="url(#silver)" stroke="#658fdf" stroke-width="2"/>
+  <path d="M48 22C76 22 91 51 91 67C91 86 69 111 47 111C28 111 25 86 25 65C25 39 30 22 48 22Z" fill="white" stroke="#8db4fa" stroke-width="2"/>
+  <g fill="#204fe6" stroke="#dbeeff" stroke-width="1.6">
+    <circle cx="50" cy="18" r="5.2"/><circle cx="27" cy="31" r="5.2"/>
+    <circle cx="21" cy="65" r="5.2"/><circle cx="27" cy="101" r="5.2"/>
+    <circle cx="51" cy="115" r="5.2"/><circle cx="79" cy="101" r="5.2"/>
+    <circle cx="82" cy="37" r="5.2"/>
+  </g>
+  <path d="M51 18L97 12M21 65L73 59M27 101L77 95M51 115L104 109M27 31L75 25" stroke="#608aec" stroke-width="1.9" stroke-dasharray="4 5"/>
+  <path d="M100 9C131 9 153 43 153 62C153 86 127 114 99 114C73 114 70 83 70 60C70 29 75 9 100 9Z" fill="url(#blueEdge)" transform="translate(-5 3)"/>
+  <path d="M100 9C131 9 153 43 153 62C153 86 127 114 99 114C73 114 70 83 70 60C70 29 75 9 100 9Z" fill="url(#cobalt)" stroke="#88b7ff" stroke-width="1.8"/>
+  <g stroke="#c4edff" stroke-width="1.75">
+    <path d="M100 19C127 19 145 48 145 62C145 80 121 104 100 104C82 104 79 81 79 60C79 36 83 19 100 19Z"/>
+    <path d="M102 29C123 29 136 51 136 62C136 79 118 94 102 94C90 94 88 77 88 60C88 43 91 29 102 29Z"/>
+    <path d="M105 40C117 40 127 53 127 62C127 73 114 84 105 84C98 84 96 72 96 60C96 50 98 40 105 40Z"/>
+  </g>
+  <ellipse cx="110" cy="62" rx="7.5" ry="11" fill="url(#mint)" stroke="#c6ffff" stroke-width="2"/>
+</g>
+</svg>
