@@ -15,7 +15,9 @@
 | 项目页 | GitHub |
 | --- | --- |
 | [Search-R1 多轮检索与回答对齐](https://fdu-zeus.github.io/projects/search-r1/) | [检索策略](https://github.com/Fdu-Zeus/cost-aware-search-r1) · [固定证据对齐](https://github.com/Fdu-Zeus/EvidenceAlign-SFT-DPO-Search-R1) |
+| [TIPS 多轮检索信用分配](https://fdu-zeus.github.io/projects/tips-search-r1/) | [tips-search-r1](https://github.com/Fdu-Zeus/tips-search-r1) |
 | [mini-SWE-Agent 上下文管理](https://fdu-zeus.github.io/projects/mini-swe-agent/) | [mini-SWE-Agent](https://github.com/Fdu-Zeus/mini-SWE-Agent) |
+| [DataDistill 数据分析 Agent 多轮在线蒸馏](https://fdu-zeus.github.io/projects/data-distill/) · [回放同题轨迹](https://fdu-zeus.github.io/projects/data-distill/#mechanism) | [DataDistill](https://github.com/Fdu-Zeus/DataDistill) · [实验报告](https://github.com/Fdu-Zeus/DataDistill/blob/main/r2/r2_20261216T031400Z/reports/FINAL_REPORT.md) |
 | [DS-STAR 数据分析流程](https://fdu-zeus.github.io/projects/ds-star/) | [DS-STAR](https://github.com/Fdu-Zeus/DS-STAR) |
 | [执行反馈与多轮 SQL 纠错](https://fdu-zeus.github.io/projects/text-to-sql/) | [Agentic Text-to-SQL](https://github.com/Fdu-Zeus/agentic-text-to-sql) |
 | [TokaReconBench 科学机器学习评测](https://fdu-zeus.github.io/projects/toka-recon-bench/) | [TokaReconBench](https://github.com/Fdu-Zeus/TokaReconBench) |
